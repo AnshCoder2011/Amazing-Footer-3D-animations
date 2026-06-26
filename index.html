@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom 3D Footer - GSAP | AnshCoder</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Import map so bare "gsap" / "lenis" specifiers resolve in the browser -->
+    <script type="importmap">
+    {
+      "imports": {
+        "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js",
+        "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js",
+        "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.mjs"
+      }
+    }
+    </script>
+</head>
+<body>
+    <section class="one">
+        <h2>One</h2>
+    </section>
+    <section class="two">
+        <h2>Two</h2>
+    </section>
+    <section class="three">
+        <h2>Three</h2>
+    </section>
+
+    <div class="footer-revealer"></div>
+
+    <footer>
+        <div class="footer-images">
+            <div class="footer-hand-img">
+                <img class="ascii-hand" src="Hand-left.png" alt="" />
+            </div>
+            <div class="footer-hand-img">
+                <img class="ascii-hand" src="Hand-right.png" alt="" />
+            </div>
+        </div>
+
+        <div class="footer-content">
+            <nav class="footer-links">
+                <a href="#">Work</a>
+                <a href="#">About</a>
+                <a href="#">Journal</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="footer-text">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Reiciendis ut autem impedit voluptates nostrum quam, molestiae voluptatum suscipit repellendus, nemo exercitationem. Nihil velit voluptate atque eum sed? Ipsam, dolorum. Aperiam libero dicta fugit?
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-header">
+            <h1>Ansh</h1>
+            <h1>Coder</h1>
+        </div>
+    </footer>
+
+    <!-- type="module" is required because script.js uses import statements -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
